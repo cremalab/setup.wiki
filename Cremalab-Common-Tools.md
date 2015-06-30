@@ -1,4 +1,4 @@
-# Common Tools at Cremalab [WIP]
+# Common Tools at Cremalab
 
 ## Ruby, Rails, Rake, Bundler, and Foreman
 
